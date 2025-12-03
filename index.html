@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux Mint Start Edition</title>
+
+<style>
+    /* ==== BASE ==== */
+    :root {
+        --mint: #9ddf70;
+        --mint-glow: #a8ff73;
+        --bg: #0b0b0c;
+        --bg2: #141416;
+        --text: #e6e6e6;
+        --text-dim: #aaaaaa;
+        --card-bg: #1a1b1d;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+    }
+
+    h1, h2 {
+        font-weight: 600;
+    }
+
+    h2 {
+        color: var(--mint);
+        margin-top: 2.8rem;
+        margin-bottom: 0.8rem;
+        letter-spacing: 0.5px;
+    }
+
+    /* ==== HEADER ==== */
+    header {
+        text-align: center;
+        padding: 4rem 1.5rem 3rem;
+        background: linear-gradient(180deg, #111 0%, #0d0d0e 100%);
+        border-bottom: 1px solid #202020;
+        position: relative;
+    }
+
+    header .icons {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-bottom: 1.5rem;
+    }
+
+    header img {
+        height: 80px;
+        filter: drop-shadow(0 0 6px rgba(157, 223, 112, 0.15));
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    header img:hover {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 12px rgba(157, 223, 112, 0.4));
+    }
+
+    header h1 {
+        font-size: 3rem;
+        margin-top: 1rem;
+        color: var(--mint);
+        text-shadow: 0 0 18px rgba(157, 223, 112, 0.25);
+    }
+
+    header p {
+        color: var(--text-dim);
+        font-size: 1.2rem;
+        margin-top: 0.6rem;
+    }
+
+    /* ==== SECTION & CARDS ==== */
+    section {
+        max-width: 900px;
+        margin: 3rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .card {
+        background: var(--card-bg);
+        padding: 1.8rem;
+        border-radius: 12px;
+        border: 1px solid #272727;
+        margin-bottom: 2rem;
+        box-shadow: 0 0 15px rgba(0,0,0,0.35);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0 25px rgba(157, 223, 112, 0.08);
+    }
+
+    ul {
+        padding-left: 1.3rem;
+        margin: 0.2rem 0 0;
+    }
+
+    /* ==== FOOTER ==== */
+    footer {
+        text-align: center;
+        margin-top: 5rem;
+        padding: 2.5rem 0;
+        background: #101011;
+        border-top: 1px solid #222;
+        color: #888;
+        font-size: 0.9rem;
+        letter-spacing: 0.5px;
+    }
+
+    a {
+        color: var(--mint);
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="icons">
+        <img src="linuxmint.svg" alt="Linux Mint Logo">
+        <img src="tux.svg" alt="Tux Linux Logo">
+    </div>
+
+    <h1>Linux Mint Start Edition</h1>
+    <p>Clean. Simple. Ready for everyone.</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>Privacy by Design</h2>
+        <p>Simple out-of-the-box regular use. Based on Ubuntu & Debian.<br>
+            A stripped-down, pre-configured and privacy-friendly Linux Mint edition.</p>
+    </div>
+
+    <div class="card">
+        <h2>Default Apps on Toolbar</h2>
+        <ul>
+            <li>LibreOffice, Thunderbird, Firefox & KeePassXC</li>
+            <li>Documentscanner, Cheese, Screenshot & Screenreader</li>
+            <li>Tekenen & PhotoCollage</li>
+            <li>File Explorer, Calculator</li>
+            <li>LocalSend, Mission Center</li>
+            <li>Terminal</li>
+            <li>VPN selector (broad list)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Setup Out of the Box</h2>
+        <ul>
+            <li>Disk Encryption: off (optional)</li>
+            <li>Dual boot: off</li>
+            <li>Theme: Mint-Y-Dark-Purple</li>
+            <li>Timezone chosen during install</li>
+            <li>NTP: 0–3.pool.ntp.org</li>
+            <li>Firewall: enabled</li>
+            <li>Package Source: linuxmint.org</li>
+            <li>Timeshift: off</li>
+            <li>Menu Button: “Linux Mint Start Edition” + house icon</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Firefox Default Settings</h2>
+        <ul>
+            <li>Dark mode</li>
+            <li>Startpage: Firefox Support (all options off)</li>
+            <li>Search Engine: Startpage.com addon (others disabled)</li>
+            <li>New pages: blank</li>
+            <li>Privacy: strong, no password asking</li>
+            <li>No history remembering</li>
+            <li>No telemetry</li>
+            <li>KeePassXC addon linked</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>KeePassXC & LibreOffice</h2>
+        <ul>
+            <li>KeePassXC uses folder: <em>KeePassFiles</em></li>
+            <li>KeePassXC dark mode & Firefox integration</li>
+            <li>LibreOffice includes MS Core fonts</li>
+            <li>Saves in MS Office file formats by default</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>User Manual</h2>
+        <ul>
+            <li>PDF manual + optional videos</li>
+            <li>DRM explanation whu no App for Netflix etc.)</li>
+            <li>Installation: like official Mint docs</li>
+            <li>Per-app basics + links to official manuals</li>
+            <li>Thunderbird import .pst specifics</li>
+            <li>App store: system packages vs Flatpak</li>
+            <li>Backup via USB</li>
+            <li>Rsync syncing --delete w/ App "Write USB Stick"</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Popular Apps</h2>
+        <ul>
+            <li>Messaging: Whatsie, Telegram, Signal, Session</li>
+            <li>Tools: Meld, Bitwarden, FileZilla</li>
+            <li>Office & mail alternatives</li>
+            <li>Games: Lutris, Proton, Stellarium</li>
+            <li>Compatibility layers: Wine, Bottles</li>
+            <li>Media: VLC, Gimp, Blender, Inkscape, Calibre, Audacity, Discord, Darktable, Krita, ClipQR</li>
+            <li>Editors: Sublime, Emacs, Nano, VSCodium</li>
+        </ul>
+    </div>
+
+</section>
+
+<footer>
+    Linux Mint Start Edition — Stylized Dark Experience
+</footer>
+
+</body>
+</html>
